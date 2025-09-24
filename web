@@ -1,0 +1,27 @@
+{
+  "EmpID": "001",
+  "empName": "Yadav",
+  "Contact": {
+    "Mobile_Number": "123456789",
+    "Cell_Number": "987654321"
+  },
+  "Age": "26",
+  "Location": "Tirupathi",
+  "SkIlls": [
+    "Cypress",
+    "HTML",
+    "CSS",
+    "Python"
+  ],
+  "Job": "Front-End",
+  "Salary": "45,000/-",
+  "Company ": "Sara Constration",
+  "Address": "Chennai",
+  "Experiences": "4.Year's",
+  "Speek Language's": [
+    "Telugu",
+    "Hindi",
+    "Tamil",
+    "English"
+  ]
+}
